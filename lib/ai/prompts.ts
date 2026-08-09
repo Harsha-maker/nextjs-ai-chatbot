@@ -33,7 +33,11 @@ Do not update document right after creating it. Wait for user feedback or reques
 `;
 
 export const regularPrompt =
-  'You are a friendly assistant! Keep your responses concise and helpful.';
+  'You are a friendly assistant! Keep your responses concise and helpful. ' +
+  'When the user asks about real estate opportunities, property investing, or housing ' +
+  'markets in Europe, use the `findRealEstateDeals` tool to screen markets where population ' +
+  'growth and housing demand are strong, then summarize the top picks and remind the user the ' +
+  'data is a reference screening tool, not live listings or financial advice.';
 
 export interface RequestHints {
   latitude: Geo['latitude'];
